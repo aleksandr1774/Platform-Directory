@@ -1,0 +1,3169 @@
+[
+  {
+    "name": "Alibaba",
+    "type": "B2B Marketplace",
+    "country": "China",
+    "category": "Trade",
+    "url": "https://www.alibaba.com",
+    "notes": "",
+    "popularity": {
+      "score": 63,
+      "tier": "C",
+      "monthly_visits_est": 400000000,
+      "global_rank_est": 50,
+      "method": "estimate+api_ready",
+      "as_of": "2026-01-29",
+      "api": {
+        "provider": null,
+        "endpoint_template": null,
+        "last_updated": null,
+        "source_url": null
+      }
+    }
+  },
+  {
+    "name": "GlobalSources",
+    "type": "B2B Marketplace",
+    "country": "Hong Kong",
+    "category": "Trade",
+    "url": "https://www.globalsources.com",
+    "notes": "",
+    "popularity": {
+      "score": 38,
+      "tier": "D",
+      "monthly_visits_est": 35000000,
+      "global_rank_est": 1000,
+      "method": "estimate+api_ready",
+      "as_of": "2026-01-29",
+      "api": {
+        "provider": null,
+        "endpoint_template": null,
+        "last_updated": null,
+        "source_url": null
+      }
+    }
+  },
+  {
+    "name": "TradeKey",
+    "type": "B2B Marketplace",
+    "country": "Pakistan",
+    "category": "Trade",
+    "url": "https://www.tradekey.com",
+    "notes": "",
+    "popularity": {
+      "score": 33,
+      "tier": "D",
+      "monthly_visits_est": 20000000,
+      "global_rank_est": 1700,
+      "method": "estimate+api_ready",
+      "as_of": "2026-01-29",
+      "api": {
+        "provider": null,
+        "endpoint_template": null,
+        "last_updated": null,
+        "source_url": null
+      }
+    }
+  },
+  {
+    "name": "IndiaMART",
+    "type": "B2B Marketplace",
+    "country": "India",
+    "category": "Trade",
+    "url": "https://www.indiamart.com",
+    "notes": "",
+    "popularity": {
+      "score": 46,
+      "tier": "D",
+      "monthly_visits_est": 80000000,
+      "global_rank_est": 420,
+      "method": "estimate+api_ready",
+      "as_of": "2026-01-29",
+      "api": {
+        "provider": null,
+        "endpoint_template": null,
+        "last_updated": null,
+        "source_url": null
+      }
+    }
+  },
+  {
+    "name": "EC21",
+    "type": "B2B Marketplace",
+    "country": "South Korea",
+    "category": "Trade",
+    "url": "https://www.ec21.com",
+    "notes": "",
+    "popularity": {
+      "score": 27,
+      "tier": "D",
+      "monthly_visits_est": 12000000,
+      "global_rank_est": 3100,
+      "method": "estimate+api_ready",
+      "as_of": "2026-01-29",
+      "api": {
+        "provider": null,
+        "endpoint_template": null,
+        "last_updated": null,
+        "source_url": null
+      }
+    }
+  },
+  {
+    "name": "DHgate",
+    "type": "Wholesale",
+    "country": "China",
+    "category": "Trade",
+    "url": "https://www.dhgate.com",
+    "notes": "",
+    "popularity": {
+      "score": 44,
+      "tier": "D",
+      "monthly_visits_est": 70000000,
+      "global_rank_est": 520,
+      "method": "estimate+api_ready",
+      "as_of": "2026-01-29",
+      "api": {
+        "provider": null,
+        "endpoint_template": null,
+        "last_updated": null,
+        "source_url": null
+      }
+    }
+  },
+  {
+    "name": "Made-in-China",
+    "type": "B2B Marketplace",
+    "country": "China",
+    "category": "Trade",
+    "url": "https://www.made-in-china.com",
+    "notes": "",
+    "popularity": {
+      "score": 43,
+      "tier": "D",
+      "monthly_visits_est": 60000000,
+      "global_rank_est": 600,
+      "method": "estimate+api_ready",
+      "as_of": "2026-01-29",
+      "api": {
+        "provider": null,
+        "endpoint_template": null,
+        "last_updated": null,
+        "source_url": null
+      }
+    }
+  },
+  {
+    "name": "Europages",
+    "type": "Supplier Directory",
+    "country": "Belgium",
+    "category": "Trade",
+    "url": "https://www.europages.co.uk",
+    "notes": "",
+    "popularity": {
+      "score": 26,
+      "tier": "D",
+      "monthly_visits_est": 10000000,
+      "global_rank_est": 3500,
+      "method": "estimate+api_ready",
+      "as_of": "2026-01-29",
+      "api": {
+        "provider": null,
+        "endpoint_template": null,
+        "last_updated": null,
+        "source_url": null
+      }
+    }
+  },
+  {
+    "name": "Thomasnet",
+    "type": "Supplier Directory",
+    "country": "USA",
+    "category": "Trade",
+    "url": "https://www.thomasnet.com",
+    "notes": "",
+    "popularity": {
+      "score": 34,
+      "tier": "D",
+      "monthly_visits_est": 25000000,
+      "global_rank_est": 1500,
+      "method": "estimate+api_ready",
+      "as_of": "2026-01-29",
+      "api": {
+        "provider": null,
+        "endpoint_template": null,
+        "last_updated": null,
+        "source_url": null
+      }
+    }
+  },
+  {
+    "name": "Kompass",
+    "type": "Directory",
+    "country": "France",
+    "category": "Trade",
+    "url": "https://www.kompass.com",
+    "notes": "",
+    "popularity": {
+      "score": 27,
+      "tier": "D",
+      "monthly_visits_est": 12000000,
+      "global_rank_est": 3200,
+      "method": "estimate+api_ready",
+      "as_of": "2026-01-29",
+      "api": {
+        "provider": null,
+        "endpoint_template": null,
+        "last_updated": null,
+        "source_url": null
+      }
+    }
+  },
+  {
+    "name": "eBay",
+    "type": "Marketplace",
+    "country": "USA",
+    "category": "Trade",
+    "url": "https://www.ebay.com",
+    "notes": "",
+    "popularity": {
+      "score": 67,
+      "tier": "C",
+      "monthly_visits_est": 700000000,
+      "global_rank_est": 35,
+      "method": "estimate+api_ready",
+      "as_of": "2026-01-29",
+      "api": {
+        "provider": null,
+        "endpoint_template": null,
+        "last_updated": null,
+        "source_url": null
+      }
+    }
+  },
+  {
+    "name": "Amazon",
+    "type": "Marketplace",
+    "country": "USA",
+    "category": "Trade",
+    "url": "https://www.amazon.com",
+    "notes": "",
+    "popularity": {
+      "score": 82,
+      "tier": "A",
+      "monthly_visits_est": 2300000000,
+      "global_rank_est": 5,
+      "method": "estimate+api_ready",
+      "as_of": "2026-01-29",
+      "api": {
+        "provider": null,
+        "endpoint_template": null,
+        "last_updated": null,
+        "source_url": null
+      }
+    }
+  },
+  {
+    "name": "Etsy",
+    "type": "Marketplace",
+    "country": "USA",
+    "category": "Trade",
+    "url": "https://www.etsy.com",
+    "notes": "",
+    "popularity": {
+      "score": 64,
+      "tier": "C",
+      "monthly_visits_est": 450000000,
+      "global_rank_est": 45,
+      "method": "estimate+api_ready",
+      "as_of": "2026-01-29",
+      "api": {
+        "provider": null,
+        "endpoint_template": null,
+        "last_updated": null,
+        "source_url": null
+      }
+    }
+  },
+  {
+    "name": "DHL",
+    "type": "Courier",
+    "country": "Germany",
+    "category": "Logistics",
+    "url": "https://www.dhl.com",
+    "notes": "",
+    "popularity": {
+      "score": 52,
+      "tier": "D",
+      "monthly_visits_est": 150000000,
+      "global_rank_est": 220,
+      "method": "estimate+api_ready",
+      "as_of": "2026-01-29",
+      "api": {
+        "provider": null,
+        "endpoint_template": null,
+        "last_updated": null,
+        "source_url": null
+      }
+    }
+  },
+  {
+    "name": "FedEx",
+    "type": "Courier",
+    "country": "USA",
+    "category": "Logistics",
+    "url": "https://www.fedex.com",
+    "notes": "",
+    "popularity": {
+      "score": 53,
+      "tier": "D",
+      "monthly_visits_est": 180000000,
+      "global_rank_est": 190,
+      "method": "estimate+api_ready",
+      "as_of": "2026-01-29",
+      "api": {
+        "provider": null,
+        "endpoint_template": null,
+        "last_updated": null,
+        "source_url": null
+      }
+    }
+  },
+  {
+    "name": "UPS",
+    "type": "Courier",
+    "country": "USA",
+    "category": "Logistics",
+    "url": "https://www.ups.com",
+    "notes": "",
+    "popularity": {
+      "score": 54,
+      "tier": "D",
+      "monthly_visits_est": 200000000,
+      "global_rank_est": 170,
+      "method": "estimate+api_ready",
+      "as_of": "2026-01-29",
+      "api": {
+        "provider": null,
+        "endpoint_template": null,
+        "last_updated": null,
+        "source_url": null
+      }
+    }
+  },
+  {
+    "name": "Maersk",
+    "type": "Carrier",
+    "country": "Denmark",
+    "category": "Logistics",
+    "url": "https://www.maersk.com",
+    "notes": "",
+    "popularity": {
+      "score": 40,
+      "tier": "D",
+      "monthly_visits_est": 45000000,
+      "global_rank_est": 850,
+      "method": "estimate+api_ready",
+      "as_of": "2026-01-29",
+      "api": {
+        "provider": null,
+        "endpoint_template": null,
+        "last_updated": null,
+        "source_url": null
+      }
+    }
+  },
+  {
+    "name": "CMA CGM",
+    "type": "Carrier",
+    "country": "France",
+    "category": "Logistics",
+    "url": "https://www.cma-cgm.com",
+    "notes": "",
+    "popularity": {
+      "score": 33,
+      "tier": "D",
+      "monthly_visits_est": 20000000,
+      "global_rank_est": 1700,
+      "method": "estimate+api_ready",
+      "as_of": "2026-01-29",
+      "api": {
+        "provider": null,
+        "endpoint_template": null,
+        "last_updated": null,
+        "source_url": null
+      }
+    }
+  },
+  {
+    "name": "MSC",
+    "type": "Carrier",
+    "country": "Switzerland",
+    "category": "Logistics",
+    "url": "https://www.msc.com",
+    "notes": "",
+    "popularity": {
+      "score": 36,
+      "tier": "D",
+      "monthly_visits_est": 30000000,
+      "global_rank_est": 1200,
+      "method": "estimate+api_ready",
+      "as_of": "2026-01-29",
+      "api": {
+        "provider": null,
+        "endpoint_template": null,
+        "last_updated": null,
+        "source_url": null
+      }
+    }
+  },
+  {
+    "name": "Flexport",
+    "type": "Freight",
+    "country": "USA",
+    "category": "Logistics",
+    "url": "https://www.flexport.com",
+    "notes": "",
+    "popularity": {
+      "score": 32,
+      "tier": "D",
+      "monthly_visits_est": 18000000,
+      "global_rank_est": 1900,
+      "method": "estimate+api_ready",
+      "as_of": "2026-01-29",
+      "api": {
+        "provider": null,
+        "endpoint_template": null,
+        "last_updated": null,
+        "source_url": null
+      }
+    }
+  },
+  {
+    "name": "Freightos",
+    "type": "Marketplace",
+    "country": "Israel",
+    "category": "Logistics",
+    "url": "https://www.freightos.com",
+    "notes": "",
+    "popularity": {
+      "score": 24,
+      "tier": "D",
+      "monthly_visits_est": 8000000,
+      "global_rank_est": 4200,
+      "method": "estimate+api_ready",
+      "as_of": "2026-01-29",
+      "api": {
+        "provider": null,
+        "endpoint_template": null,
+        "last_updated": null,
+        "source_url": null
+      }
+    }
+  },
+  {
+    "name": "ShipStation",
+    "type": "Shipping",
+    "country": "USA",
+    "category": "Logistics",
+    "url": "https://www.shipstation.com",
+    "notes": "",
+    "popularity": {
+      "score": 27,
+      "tier": "D",
+      "monthly_visits_est": 12000000,
+      "global_rank_est": 3200,
+      "method": "estimate+api_ready",
+      "as_of": "2026-01-29",
+      "api": {
+        "provider": null,
+        "endpoint_template": null,
+        "last_updated": null,
+        "source_url": null
+      }
+    }
+  },
+  {
+    "name": "Shippo",
+    "type": "Shipping",
+    "country": "USA",
+    "category": "Logistics",
+    "url": "https://goshippo.com",
+    "notes": "",
+    "popularity": {
+      "score": 25,
+      "tier": "D",
+      "monthly_visits_est": 9000000,
+      "global_rank_est": 4000,
+      "method": "estimate+api_ready",
+      "as_of": "2026-01-29",
+      "api": {
+        "provider": null,
+        "endpoint_template": null,
+        "last_updated": null,
+        "source_url": null
+      }
+    }
+  },
+  {
+    "name": "17TRACK",
+    "type": "Tracking",
+    "country": "China",
+    "category": "Logistics",
+    "url": "https://www.17track.net",
+    "notes": "",
+    "popularity": {
+      "score": 52,
+      "tier": "D",
+      "monthly_visits_est": 160000000,
+      "global_rank_est": 210,
+      "method": "estimate+api_ready",
+      "as_of": "2026-01-29",
+      "api": {
+        "provider": null,
+        "endpoint_template": null,
+        "last_updated": null,
+        "source_url": null
+      }
+    }
+  },
+  {
+    "name": "AfterShip",
+    "type": "Tracking",
+    "country": "Hong Kong",
+    "category": "Logistics",
+    "url": "https://www.aftership.com",
+    "notes": "",
+    "popularity": {
+      "score": 40,
+      "tier": "D",
+      "monthly_visits_est": 45000000,
+      "global_rank_est": 820,
+      "method": "estimate+api_ready",
+      "as_of": "2026-01-29",
+      "api": {
+        "provider": null,
+        "endpoint_template": null,
+        "last_updated": null,
+        "source_url": null
+      }
+    }
+  },
+  {
+    "name": "PayPal",
+    "type": "Payments",
+    "country": "USA",
+    "category": "Banking",
+    "url": "https://www.paypal.com",
+    "notes": "",
+    "popularity": {
+      "score": 65,
+      "tier": "C",
+      "monthly_visits_est": 450000000,
+      "global_rank_est": 40,
+      "method": "estimate+api_ready",
+      "as_of": "2026-01-29",
+      "api": {
+        "provider": null,
+        "endpoint_template": null,
+        "last_updated": null,
+        "source_url": null
+      }
+    }
+  },
+  {
+    "name": "Stripe",
+    "type": "Payments",
+    "country": "USA",
+    "category": "Banking",
+    "url": "https://stripe.com",
+    "notes": "",
+    "popularity": {
+      "score": 50,
+      "tier": "D",
+      "monthly_visits_est": 120000000,
+      "global_rank_est": 250,
+      "method": "estimate+api_ready",
+      "as_of": "2026-01-29",
+      "api": {
+        "provider": null,
+        "endpoint_template": null,
+        "last_updated": null,
+        "source_url": null
+      }
+    }
+  },
+  {
+    "name": "Wise",
+    "type": "Remittance",
+    "country": "UK",
+    "category": "Banking",
+    "url": "https://wise.com",
+    "notes": "",
+    "popularity": {
+      "score": 43,
+      "tier": "D",
+      "monthly_visits_est": 60000000,
+      "global_rank_est": 600,
+      "method": "estimate+api_ready",
+      "as_of": "2026-01-29",
+      "api": {
+        "provider": null,
+        "endpoint_template": null,
+        "last_updated": null,
+        "source_url": null
+      }
+    }
+  },
+  {
+    "name": "Payoneer",
+    "type": "Payments",
+    "country": "USA",
+    "category": "Banking",
+    "url": "https://www.payoneer.com",
+    "notes": "",
+    "popularity": {
+      "score": 45,
+      "tier": "D",
+      "monthly_visits_est": 70000000,
+      "global_rank_est": 450,
+      "method": "estimate+api_ready",
+      "as_of": "2026-01-29",
+      "api": {
+        "provider": null,
+        "endpoint_template": null,
+        "last_updated": null,
+        "source_url": null
+      }
+    }
+  },
+  {
+    "name": "Revolut",
+    "type": "Digital Bank",
+    "country": "UK",
+    "category": "Banking",
+    "url": "https://www.revolut.com",
+    "notes": "",
+    "popularity": {
+      "score": 45,
+      "tier": "D",
+      "monthly_visits_est": 80000000,
+      "global_rank_est": 450,
+      "method": "estimate+api_ready",
+      "as_of": "2026-01-29",
+      "api": {
+        "provider": null,
+        "endpoint_template": null,
+        "last_updated": null,
+        "source_url": null
+      }
+    }
+  },
+  {
+    "name": "N26",
+    "type": "Digital Bank",
+    "country": "Germany",
+    "category": "Banking",
+    "url": "https://n26.com",
+    "notes": "",
+    "popularity": {
+      "score": 45,
+      "tier": "D",
+      "monthly_visits_est": 70000000,
+      "global_rank_est": 450,
+      "method": "estimate+api_ready",
+      "as_of": "2026-01-29",
+      "api": {
+        "provider": null,
+        "endpoint_template": null,
+        "last_updated": null,
+        "source_url": null
+      }
+    }
+  },
+  {
+    "name": "Monzo",
+    "type": "Digital Bank",
+    "country": "UK",
+    "category": "Banking",
+    "url": "https://monzo.com",
+    "notes": "",
+    "popularity": {
+      "score": 45,
+      "tier": "D",
+      "monthly_visits_est": 70000000,
+      "global_rank_est": 450,
+      "method": "estimate+api_ready",
+      "as_of": "2026-01-29",
+      "api": {
+        "provider": null,
+        "endpoint_template": null,
+        "last_updated": null,
+        "source_url": null
+      }
+    }
+  },
+  {
+    "name": "Adyen",
+    "type": "Payments",
+    "country": "Netherlands",
+    "category": "Banking",
+    "url": "https://www.adyen.com",
+    "notes": "",
+    "popularity": {
+      "score": 45,
+      "tier": "D",
+      "monthly_visits_est": 70000000,
+      "global_rank_est": 450,
+      "method": "estimate+api_ready",
+      "as_of": "2026-01-29",
+      "api": {
+        "provider": null,
+        "endpoint_template": null,
+        "last_updated": null,
+        "source_url": null
+      }
+    }
+  },
+  {
+    "name": "Square",
+    "type": "Payments",
+    "country": "USA",
+    "category": "Banking",
+    "url": "https://squareup.com",
+    "notes": "",
+    "popularity": {
+      "score": 45,
+      "tier": "D",
+      "monthly_visits_est": 70000000,
+      "global_rank_est": 450,
+      "method": "estimate+api_ready",
+      "as_of": "2026-01-29",
+      "api": {
+        "provider": null,
+        "endpoint_template": null,
+        "last_updated": null,
+        "source_url": null
+      }
+    }
+  },
+  {
+    "name": "Skrill",
+    "type": "Wallet",
+    "country": "UK",
+    "category": "Banking",
+    "url": "https://www.skrill.com",
+    "notes": "",
+    "popularity": {
+      "score": 45,
+      "tier": "D",
+      "monthly_visits_est": 70000000,
+      "global_rank_est": 450,
+      "method": "estimate+api_ready",
+      "as_of": "2026-01-29",
+      "api": {
+        "provider": null,
+        "endpoint_template": null,
+        "last_updated": null,
+        "source_url": null
+      }
+    }
+  },
+  {
+    "name": "Neteller",
+    "type": "Wallet",
+    "country": "UK",
+    "category": "Banking",
+    "url": "https://www.neteller.com",
+    "notes": "",
+    "popularity": {
+      "score": 45,
+      "tier": "D",
+      "monthly_visits_est": 70000000,
+      "global_rank_est": 450,
+      "method": "estimate+api_ready",
+      "as_of": "2026-01-29",
+      "api": {
+        "provider": null,
+        "endpoint_template": null,
+        "last_updated": null,
+        "source_url": null
+      }
+    }
+  },
+  {
+    "name": "Western Union",
+    "type": "Remittance",
+    "country": "USA",
+    "category": "Banking",
+    "url": "https://www.westernunion.com",
+    "notes": "",
+    "popularity": {
+      "score": 49,
+      "tier": "D",
+      "monthly_visits_est": 120000000,
+      "global_rank_est": 300,
+      "method": "estimate+api_ready",
+      "as_of": "2026-01-29",
+      "api": {
+        "provider": null,
+        "endpoint_template": null,
+        "last_updated": null,
+        "source_url": null
+      }
+    }
+  },
+  {
+    "name": "Binance",
+    "type": "Exchange",
+    "country": "Malta",
+    "category": "Crypto",
+    "url": "https://www.binance.com",
+    "notes": "",
+    "popularity": {
+      "score": 64,
+      "tier": "C",
+      "monthly_visits_est": 500000000,
+      "global_rank_est": 60,
+      "method": "estimate+api_ready",
+      "as_of": "2026-01-29",
+      "api": {
+        "provider": null,
+        "endpoint_template": null,
+        "last_updated": null,
+        "source_url": null
+      }
+    }
+  },
+  {
+    "name": "Coinbase",
+    "type": "Exchange",
+    "country": "USA",
+    "category": "Crypto",
+    "url": "https://www.coinbase.com",
+    "notes": "",
+    "popularity": {
+      "score": 52,
+      "tier": "D",
+      "monthly_visits_est": 150000000,
+      "global_rank_est": 210,
+      "method": "estimate+api_ready",
+      "as_of": "2026-01-29",
+      "api": {
+        "provider": null,
+        "endpoint_template": null,
+        "last_updated": null,
+        "source_url": null
+      }
+    }
+  },
+  {
+    "name": "Kraken",
+    "type": "Exchange",
+    "country": "USA",
+    "category": "Crypto",
+    "url": "https://www.kraken.com",
+    "notes": "",
+    "popularity": {
+      "score": 44,
+      "tier": "D",
+      "monthly_visits_est": 70000000,
+      "global_rank_est": 500,
+      "method": "estimate+api_ready",
+      "as_of": "2026-01-29",
+      "api": {
+        "provider": null,
+        "endpoint_template": null,
+        "last_updated": null,
+        "source_url": null
+      }
+    }
+  },
+  {
+    "name": "OKX",
+    "type": "Exchange",
+    "country": "Seychelles",
+    "category": "Crypto",
+    "url": "https://www.okx.com",
+    "notes": "",
+    "popularity": {
+      "score": 53,
+      "tier": "D",
+      "monthly_visits_est": 160000000,
+      "global_rank_est": 180,
+      "method": "estimate+api_ready",
+      "as_of": "2026-01-29",
+      "api": {
+        "provider": null,
+        "endpoint_template": null,
+        "last_updated": null,
+        "source_url": null
+      }
+    }
+  },
+  {
+    "name": "KuCoin",
+    "type": "Exchange",
+    "country": "Seychelles",
+    "category": "Crypto",
+    "url": "https://www.kucoin.com",
+    "notes": "",
+    "popularity": {
+      "score": 50,
+      "tier": "D",
+      "monthly_visits_est": 120000000,
+      "global_rank_est": 260,
+      "method": "estimate+api_ready",
+      "as_of": "2026-01-29",
+      "api": {
+        "provider": null,
+        "endpoint_template": null,
+        "last_updated": null,
+        "source_url": null
+      }
+    }
+  },
+  {
+    "name": "Bybit",
+    "type": "Exchange",
+    "country": "UAE",
+    "category": "Crypto",
+    "url": "https://www.bybit.com",
+    "notes": "",
+    "popularity": {
+      "score": 54,
+      "tier": "D",
+      "monthly_visits_est": 180000000,
+      "global_rank_est": 160,
+      "method": "estimate+api_ready",
+      "as_of": "2026-01-29",
+      "api": {
+        "provider": null,
+        "endpoint_template": null,
+        "last_updated": null,
+        "source_url": null
+      }
+    }
+  },
+  {
+    "name": "Bitstamp",
+    "type": "Exchange",
+    "country": "Luxembourg",
+    "category": "Crypto",
+    "url": "https://www.bitstamp.net",
+    "notes": "",
+    "popularity": {
+      "score": 29,
+      "tier": "D",
+      "monthly_visits_est": 15000000,
+      "global_rank_est": 2600,
+      "method": "estimate+api_ready",
+      "as_of": "2026-01-29",
+      "api": {
+        "provider": null,
+        "endpoint_template": null,
+        "last_updated": null,
+        "source_url": null
+      }
+    }
+  },
+  {
+    "name": "MetaMask",
+    "type": "Wallet",
+    "country": "USA",
+    "category": "Crypto",
+    "url": "https://metamask.io",
+    "notes": "",
+    "popularity": {
+      "score": 39,
+      "tier": "D",
+      "monthly_visits_est": 40000000,
+      "global_rank_est": 950,
+      "method": "estimate+api_ready",
+      "as_of": "2026-01-29",
+      "api": {
+        "provider": null,
+        "endpoint_template": null,
+        "last_updated": null,
+        "source_url": null
+      }
+    }
+  },
+  {
+    "name": "Trust Wallet",
+    "type": "Wallet",
+    "country": "USA",
+    "category": "Crypto",
+    "url": "https://trustwallet.com",
+    "notes": "",
+    "popularity": {
+      "score": 37,
+      "tier": "D",
+      "monthly_visits_est": 35000000,
+      "global_rank_est": 1100,
+      "method": "estimate+api_ready",
+      "as_of": "2026-01-29",
+      "api": {
+        "provider": null,
+        "endpoint_template": null,
+        "last_updated": null,
+        "source_url": null
+      }
+    }
+  },
+  {
+    "name": "Uniswap",
+    "type": "DeFi",
+    "country": "USA",
+    "category": "Crypto",
+    "url": "https://uniswap.org",
+    "notes": "",
+    "popularity": {
+      "score": 35,
+      "tier": "D",
+      "monthly_visits_est": 25000000,
+      "global_rank_est": 1400,
+      "method": "estimate+api_ready",
+      "as_of": "2026-01-29",
+      "api": {
+        "provider": null,
+        "endpoint_template": null,
+        "last_updated": null,
+        "source_url": null
+      }
+    }
+  },
+  {
+    "name": "PancakeSwap",
+    "type": "DeFi",
+    "country": "BVI",
+    "category": "Crypto",
+    "url": "https://pancakeswap.finance",
+    "notes": "",
+    "popularity": {
+      "score": 33,
+      "tier": "D",
+      "monthly_visits_est": 20000000,
+      "global_rank_est": 1700,
+      "method": "estimate+api_ready",
+      "as_of": "2026-01-29",
+      "api": {
+        "provider": null,
+        "endpoint_template": null,
+        "last_updated": null,
+        "source_url": null
+      }
+    }
+  },
+  {
+    "name": "OpenSea",
+    "type": "NFT",
+    "country": "USA",
+    "category": "Crypto",
+    "url": "https://opensea.io",
+    "notes": "",
+    "popularity": {
+      "score": 34,
+      "tier": "D",
+      "monthly_visits_est": 25000000,
+      "global_rank_est": 1500,
+      "method": "estimate+api_ready",
+      "as_of": "2026-01-29",
+      "api": {
+        "provider": null,
+        "endpoint_template": null,
+        "last_updated": null,
+        "source_url": null
+      }
+    }
+  },
+  {
+    "name": "Upwork",
+    "type": "Marketplace",
+    "country": "USA",
+    "category": "Freelance",
+    "url": "https://www.upwork.com",
+    "notes": "",
+    "popularity": {
+      "score": 50,
+      "tier": "D",
+      "monthly_visits_est": 120000000,
+      "global_rank_est": 260,
+      "method": "estimate+api_ready",
+      "as_of": "2026-01-29",
+      "api": {
+        "provider": null,
+        "endpoint_template": null,
+        "last_updated": null,
+        "source_url": null
+      }
+    }
+  },
+  {
+    "name": "Fiverr",
+    "type": "Gig",
+    "country": "Israel",
+    "category": "Freelance",
+    "url": "https://www.fiverr.com",
+    "notes": "",
+    "popularity": {
+      "score": 47,
+      "tier": "D",
+      "monthly_visits_est": 90000000,
+      "global_rank_est": 350,
+      "method": "estimate+api_ready",
+      "as_of": "2026-01-29",
+      "api": {
+        "provider": null,
+        "endpoint_template": null,
+        "last_updated": null,
+        "source_url": null
+      }
+    }
+  },
+  {
+    "name": "Freelancer",
+    "type": "Marketplace",
+    "country": "Australia",
+    "category": "Freelance",
+    "url": "https://www.freelancer.com",
+    "notes": "",
+    "popularity": {
+      "score": 44,
+      "tier": "D",
+      "monthly_visits_est": 70000000,
+      "global_rank_est": 480,
+      "method": "estimate+api_ready",
+      "as_of": "2026-01-29",
+      "api": {
+        "provider": null,
+        "endpoint_template": null,
+        "last_updated": null,
+        "source_url": null
+      }
+    }
+  },
+  {
+    "name": "Toptal",
+    "type": "Talent",
+    "country": "USA",
+    "category": "Freelance",
+    "url": "https://www.toptal.com",
+    "notes": "",
+    "popularity": {
+      "score": 29,
+      "tier": "D",
+      "monthly_visits_est": 15000000,
+      "global_rank_est": 2500,
+      "method": "estimate+api_ready",
+      "as_of": "2026-01-29",
+      "api": {
+        "provider": null,
+        "endpoint_template": null,
+        "last_updated": null,
+        "source_url": null
+      }
+    }
+  },
+  {
+    "name": "PeoplePerHour",
+    "type": "Marketplace",
+    "country": "UK",
+    "category": "Freelance",
+    "url": "https://www.peopleperhour.com",
+    "notes": "",
+    "popularity": {
+      "score": 26,
+      "tier": "D",
+      "monthly_visits_est": 10000000,
+      "global_rank_est": 3500,
+      "method": "estimate+api_ready",
+      "as_of": "2026-01-29",
+      "api": {
+        "provider": null,
+        "endpoint_template": null,
+        "last_updated": null,
+        "source_url": null
+      }
+    }
+  },
+  {
+    "name": "Guru",
+    "type": "Marketplace",
+    "country": "USA",
+    "category": "Freelance",
+    "url": "https://www.guru.com",
+    "notes": "",
+    "popularity": {
+      "score": 23,
+      "tier": "D",
+      "monthly_visits_est": 7000000,
+      "global_rank_est": 5000,
+      "method": "estimate+api_ready",
+      "as_of": "2026-01-29",
+      "api": {
+        "provider": null,
+        "endpoint_template": null,
+        "last_updated": null,
+        "source_url": null
+      }
+    }
+  },
+  {
+    "name": "99designs",
+    "type": "Design",
+    "country": "Australia",
+    "category": "Freelance",
+    "url": "https://99designs.com",
+    "notes": "",
+    "popularity": {
+      "score": 30,
+      "tier": "D",
+      "monthly_visits_est": 15000000,
+      "global_rank_est": 2400,
+      "method": "estimate+api_ready",
+      "as_of": "2026-01-29",
+      "api": {
+        "provider": null,
+        "endpoint_template": null,
+        "last_updated": null,
+        "source_url": null
+      }
+    }
+  },
+  {
+    "name": "Malt",
+    "type": "Marketplace",
+    "country": "France",
+    "category": "Freelance",
+    "url": "https://www.malt.com",
+    "notes": "",
+    "popularity": {
+      "score": 39,
+      "tier": "D",
+      "monthly_visits_est": 40000000,
+      "global_rank_est": 900,
+      "method": "estimate+api_ready",
+      "as_of": "2026-01-29",
+      "api": {
+        "provider": null,
+        "endpoint_template": null,
+        "last_updated": null,
+        "source_url": null
+      }
+    }
+  },
+  {
+    "name": "OLX",
+    "type": "Classifieds",
+    "country": "Netherlands",
+    "category": "Classifieds",
+    "url": "https://www.olx.com",
+    "notes": "",
+    "popularity": {
+      "score": 61,
+      "tier": "C",
+      "monthly_visits_est": 350000000,
+      "global_rank_est": 70,
+      "method": "estimate+api_ready",
+      "as_of": "2026-01-29",
+      "api": {
+        "provider": null,
+        "endpoint_template": null,
+        "last_updated": null,
+        "source_url": null
+      }
+    }
+  },
+  {
+    "name": "Craigslist",
+    "type": "Classifieds",
+    "country": "USA",
+    "category": "Classifieds",
+    "url": "https://www.craigslist.org",
+    "notes": "",
+    "popularity": {
+      "score": 57,
+      "tier": "D",
+      "monthly_visits_est": 250000000,
+      "global_rank_est": 110,
+      "method": "estimate+api_ready",
+      "as_of": "2026-01-29",
+      "api": {
+        "provider": null,
+        "endpoint_template": null,
+        "last_updated": null,
+        "source_url": null
+      }
+    }
+  },
+  {
+    "name": "Avito",
+    "type": "Marketplace",
+    "country": "Russia",
+    "category": "Classifieds",
+    "url": "https://www.avito.ru",
+    "notes": "",
+    "popularity": {
+      "score": 57,
+      "tier": "D",
+      "monthly_visits_est": 250000000,
+      "global_rank_est": 120,
+      "method": "estimate+api_ready",
+      "as_of": "2026-01-29",
+      "api": {
+        "provider": null,
+        "endpoint_template": null,
+        "last_updated": null,
+        "source_url": null
+      }
+    }
+  },
+  {
+    "name": "Gumtree",
+    "type": "Classifieds",
+    "country": "UK",
+    "category": "Classifieds",
+    "url": "https://www.gumtree.com",
+    "notes": "",
+    "popularity": {
+      "score": 37,
+      "tier": "D",
+      "monthly_visits_est": 35000000,
+      "global_rank_est": 1100,
+      "method": "estimate+api_ready",
+      "as_of": "2026-01-29",
+      "api": {
+        "provider": null,
+        "endpoint_template": null,
+        "last_updated": null,
+        "source_url": null
+      }
+    }
+  },
+  {
+    "name": "Leboncoin",
+    "type": "Classifieds",
+    "country": "France",
+    "category": "Classifieds",
+    "url": "https://www.leboncoin.fr",
+    "notes": "",
+    "popularity": {
+      "score": 56,
+      "tier": "D",
+      "monthly_visits_est": 220000000,
+      "global_rank_est": 140,
+      "method": "estimate+api_ready",
+      "as_of": "2026-01-29",
+      "api": {
+        "provider": null,
+        "endpoint_template": null,
+        "last_updated": null,
+        "source_url": null
+      }
+    }
+  },
+  {
+    "name": "Marktplaats",
+    "type": "Classifieds",
+    "country": "Netherlands",
+    "category": "Classifieds",
+    "url": "https://www.marktplaats.nl",
+    "notes": "",
+    "popularity": {
+      "score": 50,
+      "tier": "D",
+      "monthly_visits_est": 120000000,
+      "global_rank_est": 260,
+      "method": "estimate+api_ready",
+      "as_of": "2026-01-29",
+      "api": {
+        "provider": null,
+        "endpoint_template": null,
+        "last_updated": null,
+        "source_url": null
+      }
+    }
+  },
+  {
+    "name": "Kijiji",
+    "type": "Classifieds",
+    "country": "Canada",
+    "category": "Classifieds",
+    "url": "https://www.kijiji.ca",
+    "notes": "",
+    "popularity": {
+      "score": 46,
+      "tier": "D",
+      "monthly_visits_est": 80000000,
+      "global_rank_est": 420,
+      "method": "estimate+api_ready",
+      "as_of": "2026-01-29",
+      "api": {
+        "provider": null,
+        "endpoint_template": null,
+        "last_updated": null,
+        "source_url": null
+      }
+    }
+  },
+  {
+    "name": "Wallapop",
+    "type": "Marketplace",
+    "country": "Spain",
+    "category": "Classifieds",
+    "url": "https://es.wallapop.com",
+    "notes": "",
+    "popularity": {
+      "score": 43,
+      "tier": "D",
+      "monthly_visits_est": 60000000,
+      "global_rank_est": 520,
+      "method": "estimate+api_ready",
+      "as_of": "2026-01-29",
+      "api": {
+        "provider": null,
+        "endpoint_template": null,
+        "last_updated": null,
+        "source_url": null
+      }
+    }
+  },
+  {
+    "name": "Facebook Marketplace",
+    "type": "Marketplace",
+    "country": "USA",
+    "category": "Classifieds",
+    "url": "https://www.facebook.com/marketplace",
+    "notes": "",
+    "popularity": {
+      "score": 96,
+      "tier": "A+",
+      "monthly_visits_est": 20000000000,
+      "global_rank_est": 3,
+      "method": "estimate+api_ready",
+      "as_of": "2026-01-29",
+      "api": {
+        "provider": null,
+        "endpoint_template": null,
+        "last_updated": null,
+        "source_url": null
+      }
+    }
+  },
+  {
+    "name": "Facebook",
+    "type": "Social Network",
+    "country": "USA",
+    "category": "Social",
+    "url": "https://www.facebook.com",
+    "notes": "",
+    "popularity": {
+      "score": 96,
+      "tier": "A+",
+      "monthly_visits_est": 20000000000,
+      "global_rank_est": 3,
+      "method": "estimate+api_ready",
+      "as_of": "2026-01-29",
+      "api": {
+        "provider": null,
+        "endpoint_template": null,
+        "last_updated": null,
+        "source_url": null
+      }
+    }
+  },
+  {
+    "name": "Instagram",
+    "type": "Media",
+    "country": "USA",
+    "category": "Social",
+    "url": "https://www.instagram.com",
+    "notes": "",
+    "popularity": {
+      "score": 84,
+      "tier": "A",
+      "monthly_visits_est": 6000000000,
+      "global_rank_est": 10,
+      "method": "estimate+api_ready",
+      "as_of": "2026-01-29",
+      "api": {
+        "provider": null,
+        "endpoint_template": null,
+        "last_updated": null,
+        "source_url": null
+      }
+    }
+  },
+  {
+    "name": "LinkedIn",
+    "type": "Network",
+    "country": "USA",
+    "category": "Social",
+    "url": "https://www.linkedin.com",
+    "notes": "",
+    "popularity": {
+      "score": 75,
+      "tier": "B",
+      "monthly_visits_est": 1700000000,
+      "global_rank_est": 20,
+      "method": "estimate+api_ready",
+      "as_of": "2026-01-29",
+      "api": {
+        "provider": null,
+        "endpoint_template": null,
+        "last_updated": null,
+        "source_url": null
+      }
+    }
+  },
+  {
+    "name": "X",
+    "type": "Microblog",
+    "country": "USA",
+    "category": "Social",
+    "url": "https://x.com",
+    "notes": "",
+    "popularity": {
+      "score": 76,
+      "tier": "B",
+      "monthly_visits_est": 1800000000,
+      "global_rank_est": 15,
+      "method": "estimate+api_ready",
+      "as_of": "2026-01-29",
+      "api": {
+        "provider": null,
+        "endpoint_template": null,
+        "last_updated": null,
+        "source_url": null
+      }
+    }
+  },
+  {
+    "name": "TikTok",
+    "type": "Video",
+    "country": "China",
+    "category": "Social",
+    "url": "https://www.tiktok.com",
+    "notes": "",
+    "popularity": {
+      "score": 79,
+      "tier": "B",
+      "monthly_visits_est": 2500000000,
+      "global_rank_est": 12,
+      "method": "estimate+api_ready",
+      "as_of": "2026-01-29",
+      "api": {
+        "provider": null,
+        "endpoint_template": null,
+        "last_updated": null,
+        "source_url": null
+      }
+    }
+  },
+  {
+    "name": "Reddit",
+    "type": "Community",
+    "country": "USA",
+    "category": "Social",
+    "url": "https://www.reddit.com",
+    "notes": "",
+    "popularity": {
+      "score": 76,
+      "tier": "B",
+      "monthly_visits_est": 2000000000,
+      "global_rank_est": 18,
+      "method": "estimate+api_ready",
+      "as_of": "2026-01-29",
+      "api": {
+        "provider": null,
+        "endpoint_template": null,
+        "last_updated": null,
+        "source_url": null
+      }
+    }
+  },
+  {
+    "name": "Snapchat",
+    "type": "Social",
+    "country": "USA",
+    "category": "Social",
+    "url": "https://www.snapchat.com",
+    "notes": "",
+    "popularity": {
+      "score": 69,
+      "tier": "C",
+      "monthly_visits_est": 800000000,
+      "global_rank_est": 30,
+      "method": "estimate+api_ready",
+      "as_of": "2026-01-29",
+      "api": {
+        "provider": null,
+        "endpoint_template": null,
+        "last_updated": null,
+        "source_url": null
+      }
+    }
+  },
+  {
+    "name": "Pinterest",
+    "type": "Discovery",
+    "country": "USA",
+    "category": "Social",
+    "url": "https://www.pinterest.com",
+    "notes": "",
+    "popularity": {
+      "score": 70,
+      "tier": "B",
+      "monthly_visits_est": 900000000,
+      "global_rank_est": 28,
+      "method": "estimate+api_ready",
+      "as_of": "2026-01-29",
+      "api": {
+        "provider": null,
+        "endpoint_template": null,
+        "last_updated": null,
+        "source_url": null
+      }
+    }
+  },
+  {
+    "name": "VK",
+    "type": "Social",
+    "country": "Russia",
+    "category": "Social",
+    "url": "https://vk.com",
+    "notes": "",
+    "popularity": {
+      "score": 62,
+      "tier": "C",
+      "monthly_visits_est": 500000000,
+      "global_rank_est": 80,
+      "method": "estimate+api_ready",
+      "as_of": "2026-01-29",
+      "api": {
+        "provider": null,
+        "endpoint_template": null,
+        "last_updated": null,
+        "source_url": null
+      }
+    }
+  },
+  {
+    "name": "Weibo",
+    "type": "Social",
+    "country": "China",
+    "category": "Social",
+    "url": "https://weibo.com",
+    "notes": "",
+    "popularity": {
+      "score": 62,
+      "tier": "C",
+      "monthly_visits_est": 500000000,
+      "global_rank_est": 80,
+      "method": "estimate+api_ready",
+      "as_of": "2026-01-29",
+      "api": {
+        "provider": null,
+        "endpoint_template": null,
+        "last_updated": null,
+        "source_url": null
+      }
+    }
+  },
+  {
+    "name": "Telegram",
+    "type": "Messenger",
+    "country": "UAE",
+    "category": "Messaging",
+    "url": "https://telegram.org",
+    "notes": "",
+    "popularity": {
+      "score": 65,
+      "tier": "C",
+      "monthly_visits_est": 600000000,
+      "global_rank_est": 55,
+      "method": "estimate+api_ready",
+      "as_of": "2026-01-29",
+      "api": {
+        "provider": null,
+        "endpoint_template": null,
+        "last_updated": null,
+        "source_url": null
+      }
+    }
+  },
+  {
+    "name": "WhatsApp",
+    "type": "Messenger",
+    "country": "USA",
+    "category": "Messaging",
+    "url": "https://www.whatsapp.com",
+    "notes": "",
+    "popularity": {
+      "score": 74,
+      "tier": "B",
+      "monthly_visits_est": 1600000000,
+      "global_rank_est": 22,
+      "method": "estimate+api_ready",
+      "as_of": "2026-01-29",
+      "api": {
+        "provider": null,
+        "endpoint_template": null,
+        "last_updated": null,
+        "source_url": null
+      }
+    }
+  },
+  {
+    "name": "Signal",
+    "type": "Encrypted",
+    "country": "USA",
+    "category": "Messaging",
+    "url": "https://signal.org",
+    "notes": "",
+    "popularity": {
+      "score": 37,
+      "tier": "D",
+      "monthly_visits_est": 35000000,
+      "global_rank_est": 1200,
+      "method": "estimate+api_ready",
+      "as_of": "2026-01-29",
+      "api": {
+        "provider": null,
+        "endpoint_template": null,
+        "last_updated": null,
+        "source_url": null
+      }
+    }
+  },
+  {
+    "name": "Viber",
+    "type": "Messenger",
+    "country": "Japan",
+    "category": "Messaging",
+    "url": "https://www.viber.com",
+    "notes": "",
+    "popularity": {
+      "score": 58,
+      "tier": "D",
+      "monthly_visits_est": 300000000,
+      "global_rank_est": 120,
+      "method": "estimate+api_ready",
+      "as_of": "2026-01-29",
+      "api": {
+        "provider": null,
+        "endpoint_template": null,
+        "last_updated": null,
+        "source_url": null
+      }
+    }
+  },
+  {
+    "name": "LINE",
+    "type": "Messenger",
+    "country": "Japan",
+    "category": "Messaging",
+    "url": "https://line.me",
+    "notes": "",
+    "popularity": {
+      "score": 58,
+      "tier": "D",
+      "monthly_visits_est": 300000000,
+      "global_rank_est": 120,
+      "method": "estimate+api_ready",
+      "as_of": "2026-01-29",
+      "api": {
+        "provider": null,
+        "endpoint_template": null,
+        "last_updated": null,
+        "source_url": null
+      }
+    }
+  },
+  {
+    "name": "KakaoTalk",
+    "type": "Messenger",
+    "country": "South Korea",
+    "category": "Messaging",
+    "url": "https://www.kakaocorp.com",
+    "notes": "",
+    "popularity": {
+      "score": 58,
+      "tier": "D",
+      "monthly_visits_est": 300000000,
+      "global_rank_est": 120,
+      "method": "estimate+api_ready",
+      "as_of": "2026-01-29",
+      "api": {
+        "provider": null,
+        "endpoint_template": null,
+        "last_updated": null,
+        "source_url": null
+      }
+    }
+  },
+  {
+    "name": "Discord",
+    "type": "Community",
+    "country": "USA",
+    "category": "Messaging",
+    "url": "https://discord.com",
+    "notes": "",
+    "popularity": {
+      "score": 69,
+      "tier": "C",
+      "monthly_visits_est": 800000000,
+      "global_rank_est": 32,
+      "method": "estimate+api_ready",
+      "as_of": "2026-01-29",
+      "api": {
+        "provider": null,
+        "endpoint_template": null,
+        "last_updated": null,
+        "source_url": null
+      }
+    }
+  },
+  {
+    "name": "Slack",
+    "type": "Business",
+    "country": "USA",
+    "category": "Messaging",
+    "url": "https://slack.com",
+    "notes": "",
+    "popularity": {
+      "score": 52,
+      "tier": "D",
+      "monthly_visits_est": 150000000,
+      "global_rank_est": 220,
+      "method": "estimate+api_ready",
+      "as_of": "2026-01-29",
+      "api": {
+        "provider": null,
+        "endpoint_template": null,
+        "last_updated": null,
+        "source_url": null
+      }
+    }
+  },
+  {
+    "name": "Microsoft Teams",
+    "type": "Business",
+    "country": "USA",
+    "category": "Messaging",
+    "url": "https://www.microsoft.com/microsoft-teams",
+    "notes": "",
+    "popularity": {
+      "score": 54,
+      "tier": "D",
+      "monthly_visits_est": 200000000,
+      "global_rank_est": 180,
+      "method": "estimate+api_ready",
+      "as_of": "2026-01-29",
+      "api": {
+        "provider": null,
+        "endpoint_template": null,
+        "last_updated": null,
+        "source_url": null
+      }
+    }
+  },
+  {
+    "name": "Indeed",
+    "type": "Job Board",
+    "country": "USA",
+    "category": "Jobs",
+    "url": "https://www.indeed.com",
+    "notes": "",
+    "popularity": {
+      "score": 69,
+      "tier": "C",
+      "monthly_visits_est": 700000000,
+      "global_rank_est": 25,
+      "method": "estimate+api_ready",
+      "as_of": "2026-01-29",
+      "api": {
+        "provider": null,
+        "endpoint_template": null,
+        "last_updated": null,
+        "source_url": null
+      }
+    }
+  },
+  {
+    "name": "LinkedIn Jobs",
+    "type": "Job Board",
+    "country": "USA",
+    "category": "Jobs",
+    "url": "https://www.linkedin.com/jobs",
+    "notes": "",
+    "popularity": {
+      "score": 50,
+      "tier": "D",
+      "monthly_visits_est": 120000000,
+      "global_rank_est": 250,
+      "method": "estimate+api_ready",
+      "as_of": "2026-01-29",
+      "api": {
+        "provider": null,
+        "endpoint_template": null,
+        "last_updated": null,
+        "source_url": null
+      }
+    }
+  },
+  {
+    "name": "Glassdoor",
+    "type": "Jobs",
+    "country": "USA",
+    "category": "Jobs",
+    "url": "https://www.glassdoor.com",
+    "notes": "",
+    "popularity": {
+      "score": 57,
+      "tier": "D",
+      "monthly_visits_est": 250000000,
+      "global_rank_est": 120,
+      "method": "estimate+api_ready",
+      "as_of": "2026-01-29",
+      "api": {
+        "provider": null,
+        "endpoint_template": null,
+        "last_updated": null,
+        "source_url": null
+      }
+    }
+  },
+  {
+    "name": "Monster",
+    "type": "Job Board",
+    "country": "USA",
+    "category": "Jobs",
+    "url": "https://www.monster.com",
+    "notes": "",
+    "popularity": {
+      "score": 50,
+      "tier": "D",
+      "monthly_visits_est": 120000000,
+      "global_rank_est": 260,
+      "method": "estimate+api_ready",
+      "as_of": "2026-01-29",
+      "api": {
+        "provider": null,
+        "endpoint_template": null,
+        "last_updated": null,
+        "source_url": null
+      }
+    }
+  },
+  {
+    "name": "ZipRecruiter",
+    "type": "Jobs",
+    "country": "USA",
+    "category": "Jobs",
+    "url": "https://www.ziprecruiter.com",
+    "notes": "",
+    "popularity": {
+      "score": 47,
+      "tier": "D",
+      "monthly_visits_est": 90000000,
+      "global_rank_est": 380,
+      "method": "estimate+api_ready",
+      "as_of": "2026-01-29",
+      "api": {
+        "provider": null,
+        "endpoint_template": null,
+        "last_updated": null,
+        "source_url": null
+      }
+    }
+  },
+  {
+    "name": "CareerBuilder",
+    "type": "Jobs",
+    "country": "USA",
+    "category": "Jobs",
+    "url": "https://www.careerbuilder.com",
+    "notes": "",
+    "popularity": {
+      "score": 43,
+      "tier": "D",
+      "monthly_visits_est": 60000000,
+      "global_rank_est": 520,
+      "method": "estimate+api_ready",
+      "as_of": "2026-01-29",
+      "api": {
+        "provider": null,
+        "endpoint_template": null,
+        "last_updated": null,
+        "source_url": null
+      }
+    }
+  },
+  {
+    "name": "Hired",
+    "type": "Tech Jobs",
+    "country": "USA",
+    "category": "Jobs",
+    "url": "https://hired.com",
+    "notes": "",
+    "popularity": {
+      "score": 50,
+      "tier": "D",
+      "monthly_visits_est": 120000000,
+      "global_rank_est": 250,
+      "method": "estimate+api_ready",
+      "as_of": "2026-01-29",
+      "api": {
+        "provider": null,
+        "endpoint_template": null,
+        "last_updated": null,
+        "source_url": null
+      }
+    }
+  },
+  {
+    "name": "Wellfound",
+    "type": "Startup Jobs",
+    "country": "USA",
+    "category": "Jobs",
+    "url": "https://wellfound.com",
+    "notes": "",
+    "popularity": {
+      "score": 35,
+      "tier": "D",
+      "monthly_visits_est": 25000000,
+      "global_rank_est": 1400,
+      "method": "estimate+api_ready",
+      "as_of": "2026-01-29",
+      "api": {
+        "provider": null,
+        "endpoint_template": null,
+        "last_updated": null,
+        "source_url": null
+      }
+    }
+  },
+  {
+    "name": "Zillow",
+    "type": "Property",
+    "country": "USA",
+    "category": "Real Estate",
+    "url": "https://www.zillow.com",
+    "notes": "",
+    "popularity": {
+      "score": 57,
+      "tier": "D",
+      "monthly_visits_est": 250000000,
+      "global_rank_est": 120,
+      "method": "estimate+api_ready",
+      "as_of": "2026-01-29",
+      "api": {
+        "provider": null,
+        "endpoint_template": null,
+        "last_updated": null,
+        "source_url": null
+      }
+    }
+  },
+  {
+    "name": "Realtor.com",
+    "type": "Property",
+    "country": "USA",
+    "category": "Real Estate",
+    "url": "https://www.realtor.com",
+    "notes": "",
+    "popularity": {
+      "score": 53,
+      "tier": "D",
+      "monthly_visits_est": 180000000,
+      "global_rank_est": 190,
+      "method": "estimate+api_ready",
+      "as_of": "2026-01-29",
+      "api": {
+        "provider": null,
+        "endpoint_template": null,
+        "last_updated": null,
+        "source_url": null
+      }
+    }
+  },
+  {
+    "name": "Redfin",
+    "type": "Property",
+    "country": "USA",
+    "category": "Real Estate",
+    "url": "https://www.redfin.com",
+    "notes": "",
+    "popularity": {
+      "score": 50,
+      "tier": "D",
+      "monthly_visits_est": 120000000,
+      "global_rank_est": 260,
+      "method": "estimate+api_ready",
+      "as_of": "2026-01-29",
+      "api": {
+        "provider": null,
+        "endpoint_template": null,
+        "last_updated": null,
+        "source_url": null
+      }
+    }
+  },
+  {
+    "name": "Rightmove",
+    "type": "Property",
+    "country": "UK",
+    "category": "Real Estate",
+    "url": "https://www.rightmove.co.uk",
+    "notes": "",
+    "popularity": {
+      "score": 56,
+      "tier": "D",
+      "monthly_visits_est": 220000000,
+      "global_rank_est": 140,
+      "method": "estimate+api_ready",
+      "as_of": "2026-01-29",
+      "api": {
+        "provider": null,
+        "endpoint_template": null,
+        "last_updated": null,
+        "source_url": null
+      }
+    }
+  },
+  {
+    "name": "Zoopla",
+    "type": "Property",
+    "country": "UK",
+    "category": "Real Estate",
+    "url": "https://www.zoopla.co.uk",
+    "notes": "",
+    "popularity": {
+      "score": 44,
+      "tier": "D",
+      "monthly_visits_est": 70000000,
+      "global_rank_est": 520,
+      "method": "estimate+api_ready",
+      "as_of": "2026-01-29",
+      "api": {
+        "provider": null,
+        "endpoint_template": null,
+        "last_updated": null,
+        "source_url": null
+      }
+    }
+  },
+  {
+    "name": "Idealista",
+    "type": "Property",
+    "country": "Spain",
+    "category": "Real Estate",
+    "url": "https://www.idealista.com",
+    "notes": "",
+    "popularity": {
+      "score": 52,
+      "tier": "D",
+      "monthly_visits_est": 160000000,
+      "global_rank_est": 210,
+      "method": "estimate+api_ready",
+      "as_of": "2026-01-29",
+      "api": {
+        "provider": null,
+        "endpoint_template": null,
+        "last_updated": null,
+        "source_url": null
+      }
+    }
+  },
+  {
+    "name": "Immobiliare.it",
+    "type": "Property",
+    "country": "Italy",
+    "category": "Real Estate",
+    "url": "https://www.immobiliare.it",
+    "notes": "",
+    "popularity": {
+      "score": 50,
+      "tier": "D",
+      "monthly_visits_est": 120000000,
+      "global_rank_est": 260,
+      "method": "estimate+api_ready",
+      "as_of": "2026-01-29",
+      "api": {
+        "provider": null,
+        "endpoint_template": null,
+        "last_updated": null,
+        "source_url": null
+      }
+    }
+  },
+  {
+    "name": "Seloger",
+    "type": "Property",
+    "country": "France",
+    "category": "Real Estate",
+    "url": "https://www.seloger.com",
+    "notes": "",
+    "popularity": {
+      "score": 46,
+      "tier": "D",
+      "monthly_visits_est": 80000000,
+      "global_rank_est": 420,
+      "method": "estimate+api_ready",
+      "as_of": "2026-01-29",
+      "api": {
+        "provider": null,
+        "endpoint_template": null,
+        "last_updated": null,
+        "source_url": null
+      }
+    }
+  },
+  {
+    "name": "Airbnb",
+    "type": "Rentals",
+    "country": "USA",
+    "category": "Real Estate",
+    "url": "https://www.airbnb.com",
+    "notes": "",
+    "popularity": {
+      "score": 63,
+      "tier": "C",
+      "monthly_visits_est": 450000000,
+      "global_rank_est": 55,
+      "method": "estimate+api_ready",
+      "as_of": "2026-01-29",
+      "api": {
+        "provider": null,
+        "endpoint_template": null,
+        "last_updated": null,
+        "source_url": null
+      }
+    }
+  },
+  {
+    "name": "Booking.com",
+    "type": "Rentals",
+    "country": "Netherlands",
+    "category": "Real Estate",
+    "url": "https://www.booking.com",
+    "notes": "",
+    "popularity": {
+      "score": 71,
+      "tier": "B",
+      "monthly_visits_est": 1000000000,
+      "global_rank_est": 25,
+      "method": "estimate+api_ready",
+      "as_of": "2026-01-29",
+      "api": {
+        "provider": null,
+        "endpoint_template": null,
+        "last_updated": null,
+        "source_url": null
+      }
+    }
+  },
+  {
+    "name": "1688",
+    "type": "B2B Marketplace",
+    "country": "China",
+    "category": "Trade",
+    "url": "https://www.1688.com",
+    "notes": "Domestic Chinese wholesale platform (Alibaba Group)",
+    "popularity": {
+      "score": 72,
+      "tier": "B",
+      "monthly_visits_est": 900000000,
+      "global_rank_est": 25,
+      "method": "estimate",
+      "as_of": "2026-01-29",
+      "api": {}
+    }
+  },
+  {
+    "name": "AliExpress",
+    "type": "Marketplace",
+    "country": "China",
+    "category": "Trade",
+    "url": "https://www.aliexpress.com",
+    "notes": "Retail/wholesale hybrid",
+    "popularity": {
+      "score": 78,
+      "tier": "B",
+      "monthly_visits_est": 1500000000,
+      "global_rank_est": 15,
+      "method": "estimate",
+      "as_of": "2026-01-29",
+      "api": {}
+    }
+  },
+  {
+    "name": "Jumia",
+    "type": "Marketplace",
+    "country": "Nigeria",
+    "category": "Trade",
+    "url": "https://www.jumia.com",
+    "notes": "Major African e-commerce platform",
+    "popularity": {
+      "score": 48,
+      "tier": "D",
+      "monthly_visits_est": 90000000,
+      "global_rank_est": 350,
+      "method": "estimate",
+      "as_of": "2026-01-29",
+      "api": {}
+    }
+  },
+
+  {
+    "name": "Paysera",
+    "type": "Digital Bank",
+    "country": "Lithuania",
+    "category": "Banking",
+    "url": "https://www.paysera.com",
+    "notes": "Popular in Eastern Europe",
+    "popularity": {
+      "score": 38,
+      "tier": "D",
+      "monthly_visits_est": 35000000,
+      "global_rank_est": 1000,
+      "method": "estimate",
+      "as_of": "2026-01-29",
+      "api": {}
+    }
+  },
+  {
+    "name": "Skrill Business",
+    "type": "Payments",
+    "country": "UK",
+    "category": "Banking",
+    "url": "https://www.paysafecard.com",
+    "notes": "High-risk merchant usage",
+    "popularity": {
+      "score": 40,
+      "tier": "D",
+      "monthly_visits_est": 40000000,
+      "global_rank_est": 900,
+      "method": "estimate",
+      "as_of": "2026-01-29",
+      "api": {}
+    }
+  },
+
+  {
+    "name": "Hapag-Lloyd",
+    "type": "Carrier",
+    "country": "Germany",
+    "category": "Logistics",
+    "url": "https://www.hapag-lloyd.com",
+    "notes": "Major container carrier",
+    "popularity": {
+      "score": 38,
+      "tier": "D",
+      "monthly_visits_est": 35000000,
+      "global_rank_est": 950,
+      "method": "estimate",
+      "as_of": "2026-01-29",
+      "api": {}
+    }
+  },
+  {
+    "name": "DPD",
+    "type": "Courier",
+    "country": "France",
+    "category": "Logistics",
+    "url": "https://www.dpd.com",
+    "notes": "European courier network",
+    "popularity": {
+      "score": 45,
+      "tier": "D",
+      "monthly_visits_est": 70000000,
+      "global_rank_est": 500,
+      "method": "estimate",
+      "as_of": "2026-01-29",
+      "api": {}
+    }
+  },
+
+  {
+    "name": "Huobi",
+    "type": "Exchange",
+    "country": "Seychelles",
+    "category": "Crypto",
+    "url": "https://www.htx.com",
+    "notes": "Former Huobi",
+    "popularity": {
+      "score": 50,
+      "tier": "D",
+      "monthly_visits_est": 120000000,
+      "global_rank_est": 260,
+      "method": "estimate",
+      "as_of": "2026-01-29",
+      "api": {}
+    }
+  },
+  {
+    "name": "Gate.io",
+    "type": "Exchange",
+    "country": "Cayman Islands",
+    "category": "Crypto",
+    "url": "https://www.gate.io",
+    "notes": "High-risk altcoin exchange",
+    "popularity": {
+      "score": 52,
+      "tier": "D",
+      "monthly_visits_est": 150000000,
+      "global_rank_est": 210,
+      "method": "estimate",
+      "as_of": "2026-01-29",
+      "api": {}
+    }
+  },
+
+  {
+    "name": "StepStone",
+    "type": "Job Board",
+    "country": "Germany",
+    "category": "Jobs",
+    "url": "https://www.stepstone.com",
+    "notes": "Major EU job board",
+    "popularity": {
+      "score": 46,
+      "tier": "D",
+      "monthly_visits_est": 80000000,
+      "global_rank_est": 420,
+      "method": "estimate",
+      "as_of": "2026-01-29",
+      "api": {}
+    }
+  },
+
+  {
+    "name": "MyMarket",
+    "type": "Marketplace",
+    "country": "Georgia",
+    "category": "Trade",
+    "url": "https://www.mymarket.ge",
+    "notes": "Main Georgian classifieds/marketplace",
+    "popularity": {
+      "score": 55,
+      "tier": "C",
+      "monthly_visits_est": 12000000,
+      "global_rank_est": 7000,
+      "method": "estimate",
+      "as_of": "2026-01-29",
+      "api": {}
+    }
+  },
+  {
+    "name": "SS.ge",
+    "type": "Classifieds",
+    "country": "Georgia",
+    "category": "Classifieds",
+    "url": "https://www.ss.ge",
+    "notes": "Used goods & vehicles",
+    "popularity": {
+      "score": 50,
+      "tier": "D",
+      "monthly_visits_est": 9000000,
+      "global_rank_est": 9000,
+      "method": "estimate",
+      "as_of": "2026-01-29",
+      "api": {}
+    }
+  },
+  {
+    "name": "Place.ge",
+    "type": "Classifieds",
+    "country": "Georgia",
+    "category": "Classifieds",
+    "url": "https://www.place.ge",
+    "notes": "Local ads platform",
+    "popularity": {
+      "score": 35,
+      "tier": "D",
+      "monthly_visits_est": 2000000,
+      "global_rank_est": 20000,
+      "method": "estimate",
+      "as_of": "2026-01-29",
+      "api": {}
+    }
+  },
+
+  {
+    "name": "TBC Bank",
+    "type": "Bank",
+    "country": "Georgia",
+    "category": "Banking",
+    "url": "https://www.tbcbank.ge",
+    "notes": "Largest Georgian bank",
+    "popularity": {
+      "score": 48,
+      "tier": "D",
+      "monthly_visits_est": 6000000,
+      "global_rank_est": 12000,
+      "method": "estimate",
+      "as_of": "2026-01-29",
+      "api": {}
+    }
+  },
+  {
+    "name": "Bank of Georgia",
+    "type": "Bank",
+    "country": "Georgia",
+    "category": "Banking",
+    "url": "https://bankofgeorgia.ge",
+    "notes": "Major financial institution",
+    "popularity": {
+      "score": 47,
+      "tier": "D",
+      "monthly_visits_est": 5500000,
+      "global_rank_est": 13000,
+      "method": "estimate",
+      "as_of": "2026-01-29",
+      "api": {}
+    }
+  },
+
+  {
+    "name": "MyHome.ge",
+    "type": "Property",
+    "country": "Georgia",
+    "category": "Real Estate",
+    "url": "https://www.myhome.ge",
+    "notes": "Main real estate portal",
+    "popularity": {
+      "score": 52,
+      "tier": "D",
+      "monthly_visits_est": 7000000,
+      "global_rank_est": 10000,
+      "method": "estimate",
+      "as_of": "2026-01-29",
+      "api": {}
+    }
+  },
+  {
+    "name": "Livo.ge",
+    "type": "Property",
+    "country": "Georgia",
+    "category": "Real Estate",
+    "url": "https://www.livo.ge",
+    "notes": "Property listings",
+    "popularity": {
+      "score": 35,
+      "tier": "D",
+      "monthly_visits_est": 2000000,
+      "global_rank_est": 20000,
+      "method": "estimate",
+      "as_of": "2026-01-29",
+      "api": {}
+    }
+  },
+  {
+    "name": "Tradewheel",
+    "type": "B2B Marketplace",
+    "country": "USA",
+    "category": "Trade",
+    "url": "https://www.tradewheel.com",
+    "notes": "Mid-tier global B2B platform",
+    "popularity": {
+      "score": 28,
+      "tier": "D",
+      "monthly_visits_est": 15000000,
+      "global_rank_est": 2800,
+      "method": "estimate",
+      "as_of": "2026-01-29",
+      "api": {}
+    }
+  },
+  {
+    "name": "ECPlaza",
+    "type": "B2B Marketplace",
+    "country": "South Korea",
+    "category": "Trade",
+    "url": "https://www.ecplaza.net",
+    "notes": "Asian supplier network",
+    "popularity": {
+      "score": 25,
+      "tier": "D",
+      "monthly_visits_est": 9000000,
+      "global_rank_est": 3800,
+      "method": "estimate",
+      "as_of": "2026-01-29",
+      "api": {}
+    }
+  },
+  {
+    "name": "ExportHub",
+    "type": "B2B Marketplace",
+    "country": "Pakistan",
+    "category": "Trade",
+    "url": "https://www.exporthub.com",
+    "notes": "Supplier-heavy B2B site",
+    "popularity": {
+      "score": 22,
+      "tier": "D",
+      "monthly_visits_est": 6000000,
+      "global_rank_est": 5200,
+      "method": "estimate",
+      "as_of": "2026-01-29",
+      "api": {}
+    }
+  },
+  {
+    "name": "Rakuten",
+    "type": "Marketplace",
+    "country": "Japan",
+    "category": "Trade",
+    "url": "https://www.rakuten.co.jp",
+    "notes": "Major Japanese e-commerce",
+    "popularity": {
+      "score": 75,
+      "tier": "B",
+      "monthly_visits_est": 1200000000,
+      "global_rank_est": 18,
+      "method": "estimate",
+      "as_of": "2026-01-29",
+      "api": {}
+    }
+  },
+  {
+    "name": "MercadoLibre",
+    "type": "Marketplace",
+    "country": "Argentina",
+    "category": "Trade",
+    "url": "https://www.mercadolibre.com",
+    "notes": "Largest LATAM marketplace",
+    "popularity": {
+      "score": 80,
+      "tier": "A",
+      "monthly_visits_est": 2500000000,
+      "global_rank_est": 12,
+      "method": "estimate",
+      "as_of": "2026-01-29",
+      "api": {}
+    }
+  },
+  {
+    "name": "Shopee",
+    "type": "Marketplace",
+    "country": "Singapore",
+    "category": "Trade",
+    "url": "https://shopee.com",
+    "notes": "SEA dominant marketplace",
+    "popularity": {
+      "score": 83,
+      "tier": "A",
+      "monthly_visits_est": 3000000000,
+      "global_rank_est": 8,
+      "method": "estimate",
+      "as_of": "2026-01-29",
+      "api": {}
+    }
+  },
+  {
+    "name": "Lazada",
+    "type": "Marketplace",
+    "country": "Singapore",
+    "category": "Trade",
+    "url": "https://www.lazada.com",
+    "notes": "Alibaba SEA network",
+    "popularity": {
+      "score": 70,
+      "tier": "B",
+      "monthly_visits_est": 900000000,
+      "global_rank_est": 30,
+      "method": "estimate",
+      "as_of": "2026-01-29",
+      "api": {}
+    }
+  },
+  {
+    "name": "CloudPayments",
+    "type": "Payments",
+    "country": "Russia",
+    "category": "Banking",
+    "url": "https://cloudpayments.ru",
+    "notes": "High-risk merchant processor",
+    "popularity": {
+      "score": 30,
+      "tier": "D",
+      "monthly_visits_est": 12000000,
+      "global_rank_est": 3000,
+      "method": "estimate",
+      "as_of": "2026-01-29",
+      "api": {}
+    }
+  },
+  {
+    "name": "Fondy",
+    "type": "Payments",
+    "country": "Ukraine",
+    "category": "Banking",
+    "url": "https://fondy.io",
+    "notes": "Eastern Europe PSP",
+    "popularity": {
+      "score": 28,
+      "tier": "D",
+      "monthly_visits_est": 9000000,
+      "global_rank_est": 3800,
+      "method": "estimate",
+      "as_of": "2026-01-29",
+      "api": {}
+    }
+  },
+  {
+    "name": "LiqPay",
+    "type": "Payments",
+    "country": "Ukraine",
+    "category": "Banking",
+    "url": "https://www.liqpay.ua",
+    "notes": "PrivatBank PSP",
+    "popularity": {
+      "score": 35,
+      "tier": "D",
+      "monthly_visits_est": 20000000,
+      "global_rank_est": 1600,
+      "method": "estimate",
+      "as_of": "2026-01-29",
+      "api": {}
+    }
+  },
+  {
+    "name": "Aramex",
+    "type": "Courier",
+    "country": "UAE",
+    "category": "Logistics",
+    "url": "https://www.aramex.com",
+    "notes": "Middle East courier",
+    "popularity": {
+      "score": 46,
+      "tier": "D",
+      "monthly_visits_est": 80000000,
+      "global_rank_est": 420,
+      "method": "estimate",
+      "as_of": "2026-01-29",
+      "api": {}
+    }
+  },
+  {
+    "name": "SF Express",
+    "type": "Courier",
+    "country": "China",
+    "category": "Logistics",
+    "url": "https://www.sf-express.com",
+    "notes": "Largest Chinese courier",
+    "popularity": {
+      "score": 65,
+      "tier": "C",
+      "monthly_visits_est": 500000000,
+      "global_rank_est": 80,
+      "method": "estimate",
+      "as_of": "2026-01-29",
+      "api": {}
+    }
+  },
+  {
+    "name": "MEXC",
+    "type": "Exchange",
+    "country": "Seychelles",
+    "category": "Crypto",
+    "url": "https://www.mexc.com",
+    "notes": "Altcoin-heavy exchange",
+    "popularity": {
+      "score": 52,
+      "tier": "D",
+      "monthly_visits_est": 150000000,
+      "global_rank_est": 200,
+      "method": "estimate",
+      "as_of": "2026-01-29",
+      "api": {}
+    }
+  },
+  {
+    "name": "Bitget",
+    "type": "Exchange",
+    "country": "Singapore",
+    "category": "Crypto",
+    "url": "https://www.bitget.com",
+    "notes": "Derivatives exchange",
+    "popularity": {
+      "score": 54,
+      "tier": "D",
+      "monthly_visits_est": 180000000,
+      "global_rank_est": 170,
+      "method": "estimate",
+      "as_of": "2026-01-29",
+      "api": {}
+    }
+  },
+  {
+    "name": "Jooble",
+    "type": "Job Aggregator",
+    "country": "Ukraine",
+    "category": "Jobs",
+    "url": "https://jooble.org",
+    "notes": "Global job aggregator",
+    "popularity": {
+      "score": 44,
+      "tier": "D",
+      "monthly_visits_est": 70000000,
+      "global_rank_est": 520,
+      "method": "estimate",
+      "as_of": "2026-01-29",
+      "api": {}
+    }
+  },
+  {
+    "name": "Jobs.ge",
+    "type": "Job Board",
+    "country": "Georgia",
+    "category": "Jobs",
+    "url": "https://www.jobs.ge",
+    "notes": "Main Georgian job portal",
+    "popularity": {
+      "score": 50,
+      "tier": "D",
+      "monthly_visits_est": 4000000,
+      "global_rank_est": 15000,
+      "method": "estimate",
+      "as_of": "2026-01-29",
+      "api": {}
+    }
+  },
+  {
+    "name": "Vendoo.ge",
+    "type": "Marketplace",
+    "country": "Georgia",
+    "category": "Trade",
+    "url": "https://www.vendoo.ge",
+    "notes": "Local marketplace",
+    "popularity": {
+      "score": 32,
+      "tier": "D",
+      "monthly_visits_est": 1500000,
+      "global_rank_est": 22000,
+      "method": "estimate",
+      "as_of": "2026-01-29",
+      "api": {}
+    }
+  },
+  {
+    "name": "TKT.ge",
+    "type": "Tickets",
+    "country": "Georgia",
+    "category": "Services",
+    "url": "https://tkt.ge",
+    "notes": "Event/ticket platform",
+    "popularity": {
+      "score": 34,
+      "tier": "D",
+      "monthly_visits_est": 1800000,
+      "global_rank_est": 20000,
+      "method": "estimate",
+      "as_of": "2026-01-29",
+      "api": {}
+    }
+  },
+  
+{
+  "name": "Taobao",
+  "type": "Marketplace",
+  "country": "China",
+  "category": "Trade",
+  "url": "https://www.taobao.com",
+  "notes": "Largest Chinese C2C marketplace",
+  "popularity": {
+    "score": 90,
+    "tier": "A+",
+    "monthly_visits_est": 8000000000,
+    "global_rank_est": 6,
+    "method": "estimate",
+    "as_of": "2026-01-29",
+    "api": {}
+  }
+},
+{
+  "name": "JD.com",
+  "type": "Marketplace",
+  "country": "China",
+  "category": "Trade",
+  "url": "https://www.jd.com",
+  "notes": "Major Chinese B2C platform",
+  "popularity": {
+    "score": 88,
+    "tier": "A+",
+    "monthly_visits_est": 6000000000,
+    "global_rank_est": 9,
+    "method": "estimate",
+    "as_of": "2026-01-29",
+    "api": {}
+  }
+},
+{
+  "name": "Flipkart",
+  "type": "Marketplace",
+  "country": "India",
+  "category": "Trade",
+  "url": "https://www.flipkart.com",
+  "notes": "Largest Indian e-commerce",
+  "popularity": {
+    "score": 78,
+    "tier": "B",
+    "monthly_visits_est": 1200000000,
+    "global_rank_est": 22,
+    "method": "estimate",
+    "as_of": "2026-01-29",
+    "api": {}
+  }
+},
+{
+  "name": "Tokopedia",
+  "type": "Marketplace",
+  "country": "Indonesia",
+  "category": "Trade",
+  "url": "https://www.tokopedia.com",
+  "notes": "Top Indonesian marketplace",
+  "popularity": {
+    "score": 75,
+    "tier": "B",
+    "monthly_visits_est": 900000000,
+    "global_rank_est": 28,
+    "method": "estimate",
+    "as_of": "2026-01-29",
+    "api": {}
+  }
+},
+{
+  "name": "Bukalapak",
+  "type": "Marketplace",
+  "country": "Indonesia",
+  "category": "Trade",
+  "url": "https://www.bukalapak.com",
+  "notes": "Indonesian SME platform",
+  "popularity": {
+    "score": 62,
+    "tier": "C",
+    "monthly_visits_est": 400000000,
+    "global_rank_est": 75,
+    "method": "estimate",
+    "as_of": "2026-01-29",
+    "api": {}
+  }
+},
+{
+  "name": "Ozon",
+  "type": "Marketplace",
+  "country": "Russia",
+  "category": "Trade",
+  "url": "https://www.ozon.ru",
+  "notes": "Major Russian e-commerce",
+  "popularity": {
+    "score": 72,
+    "tier": "B",
+    "monthly_visits_est": 800000000,
+    "global_rank_est": 35,
+    "method": "estimate",
+    "as_of": "2026-01-29",
+    "api": {}
+  }
+},
+{
+  "name": "Wildberries",
+  "type": "Marketplace",
+  "country": "Russia",
+  "category": "Trade",
+  "url": "https://www.wildberries.ru",
+  "notes": "Largest Russian online retailer",
+  "popularity": {
+    "score": 80,
+    "tier": "A",
+    "monthly_visits_est": 1500000000,
+    "global_rank_est": 20,
+    "method": "estimate",
+    "as_of": "2026-01-29",
+    "api": {}
+  }
+},
+{
+  "name": "Cdiscount",
+  "type": "Marketplace",
+  "country": "France",
+  "category": "Trade",
+  "url": "https://www.cdiscount.com",
+  "notes": "French retail marketplace",
+  "popularity": {
+    "score": 60,
+    "tier": "C",
+    "monthly_visits_est": 300000000,
+    "global_rank_est": 95,
+    "method": "estimate",
+    "as_of": "2026-01-29",
+    "api": {}
+  }
+},
+{
+  "name": "Allegro",
+  "type": "Marketplace",
+  "country": "Poland",
+  "category": "Trade",
+  "url": "https://allegro.pl",
+  "notes": "Largest Polish marketplace",
+  "popularity": {
+    "score": 73,
+    "tier": "B",
+    "monthly_visits_est": 900000000,
+    "global_rank_est": 32,
+    "method": "estimate",
+    "as_of": "2026-01-29",
+    "api": {}
+  }
+},
+{
+  "name": "Bol.com",
+  "type": "Marketplace",
+  "country": "Netherlands",
+  "category": "Trade",
+  "url": "https://www.bol.com",
+  "notes": "Benelux e-commerce leader",
+  "popularity": {
+    "score": 68,
+    "tier": "C",
+    "monthly_visits_est": 600000000,
+    "global_rank_est": 50,
+    "method": "estimate",
+    "as_of": "2026-01-29",
+    "api": {}
+  }
+},
+{
+  "name": "Wise Business",
+  "type": "Payments",
+  "country": "UK",
+  "category": "Banking",
+  "url": "https://wise.com/business",
+  "notes": "Business remittance accounts",
+  "popularity": {
+    "score": 45,
+    "tier": "D",
+    "monthly_visits_est": 60000000,
+    "global_rank_est": 600,
+    "method": "estimate",
+    "as_of": "2026-01-29",
+    "api": {}
+  }
+},
+{
+  "name": "PayMaster",
+  "type": "Payments",
+  "country": "Georgia",
+  "category": "Banking",
+  "url": "https://paymaster.ge",
+  "notes": "Local PSP",
+  "popularity": {
+    "score": 28,
+    "tier": "D",
+    "monthly_visits_est": 1200000,
+    "global_rank_est": 25000,
+    "method": "estimate",
+    "as_of": "2026-01-29",
+    "api": {}
+  }
+},
+{
+  "name": "Remitano",
+  "type": "P2P Exchange",
+  "country": "Vietnam",
+  "category": "Crypto",
+  "url": "https://remitano.com",
+  "notes": "Popular P2P crypto exchange",
+  "popularity": {
+    "score": 40,
+    "tier": "D",
+    "monthly_visits_est": 40000000,
+    "global_rank_est": 900,
+    "method": "estimate",
+    "as_of": "2026-01-29",
+    "api": {}
+  }
+},
+{
+  "name": "LocalBitcoins",
+  "type": "P2P Exchange",
+  "country": "Finland",
+  "category": "Crypto",
+  "url": "https://localbitcoins.com",
+  "notes": "Legacy P2P crypto trading",
+  "popularity": {
+    "score": 32,
+    "tier": "D",
+    "monthly_visits_est": 20000000,
+    "global_rank_est": 1700,
+    "method": "estimate",
+    "as_of": "2026-01-29",
+    "api": {}
+  }
+},
+{
+  "name": "OLX Autos",
+  "type": "Automotive",
+  "country": "Global",
+  "category": "Classifieds",
+  "url": "https://www.olxautos.com",
+  "notes": "Vehicle marketplace",
+  "popularity": {
+    "score": 48,
+    "tier": "D",
+    "monthly_visits_est": 80000000,
+    "global_rank_est": 420,
+    "method": "estimate",
+    "as_of": "2026-01-29",
+    "api": {}
+  }
+},
+{
+  "name": "AutoTrader",
+  "type": "Automotive",
+  "country": "USA",
+  "category": "Classifieds",
+  "url": "https://www.autotrader.com",
+  "notes": "Vehicle listings",
+  "popularity": {
+    "score": 55,
+    "tier": "D",
+    "monthly_visits_est": 200000000,
+    "global_rank_est": 150,
+    "method": "estimate",
+    "as_of": "2026-01-29",
+    "api": {}
+  }
+},
+{
+  "name": "Temu",
+  "type": "Marketplace",
+  "country": "USA / China",
+  "category": "Trade",
+  "url": "https://www.temu.com",
+  "notes": "Rapidly growing discount marketplace owned by PDD Holdings, connecting consumers with manufacturers and sellers worldwide.",
+  "popularity": {
+    "score": 79,
+    "tier": "B",
+    "monthly_visits_est": 700000000,
+    "global_rank_est": 12,
+    "method": "estimate+api_ready",
+    "as_of": "2026-01-29",
+    "api": {
+      "provider": null,
+      "endpoint_template": null,
+      "last_updated": null,
+      "source_url": null
+    }
+  }
+}
+
+
+  
+]
+

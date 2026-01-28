@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Platforms by Country</title>
+  <link rel="stylesheet" href="./assets/style.css" />
+</head>
+<body>
+<header>
+  <nav>
+    <a href="index.html">All Platforms</a>
+    <a href="countries.html">By Country</a>
+    <a href="categories.html">By Category</a>
+  </nav>
+</header>
+
+<main>
+  <h1>Platforms by Country</h1>
+  <p class="small">Grouped by primary market/region. Each country shows quick links to filter by category.</p>
+  <div id="groups"></div>
+</main>
+
+<script src="./assets/app.js"></script>
+<script>
+  PlatformsApp.renderCountries().catch(err => {
+    document.getElementById("groups").innerHTML =
+      "<div class='card'><h3>Error</h3><p class='small'>" + (err?.message || err) + "</p></div>";
+  });
+</script>
+</body>
+</html>

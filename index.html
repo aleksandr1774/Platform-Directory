@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ScamIntel Platforms Directory</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header>
+    <h1>Platform Directory</h1>
+    <p class="sub">Search + filters • Logos • Popularity Index (estimate + API-ready)</p>
+  </header>
+
+  <div class="controls">
+    <input type="text" id="searchInput" placeholder="Search by name, category, type..." />
+
+    <select id="countryFilter">
+      <option value="all">All Countries</option>
+    </select>
+
+    <select id="categoryFilter">
+      <option value="all">All Categories</option>
+    </select>
+
+    <select id="tierFilter">
+      <option value="all">All Tiers</option>
+      <option value="A+">A+</option>
+      <option value="A">A</option>
+      <option value="B">B</option>
+      <option value="C">C</option>
+      <option value="D">D</option>
+    </select>
+
+    <select id="scoreFilter">
+      <option value="all">Any Score</option>
+      <option value="90">90+</option>
+      <option value="80">80+</option>
+      <option value="70">70+</option>
+      <option value="60">60+</option>
+    </select>
+  </div>
+
+  <main>
+    <div class="meta" id="meta"></div>
+    <div class="grid" id="grid"></div>
+  </main>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>
